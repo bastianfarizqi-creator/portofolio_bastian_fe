@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio Bastian Ilham Farizqi | Web Developer</title>
+    <meta name="description" content="Portofolio profesional Bastian Ilham Farizqi, seorang Web Developer dan Desainer UI/UX.">
+    
+    <!-- Memuat Tailwind CSS via CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Konfigurasi Tema Tailwind Kustom -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#6366f1', // Indigo 500
+                        secondary: '#a855f7', // Purple 500
+                        dark: '#0f172a', // Slate 900
+                        card: '#1e293b', // Slate 800
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts (Inter) -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Efek gradasi teks */
+        .text-gradient {
+            background: linear-gradient(to right, #6366f1, #a855f7);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        /* Animasi halus saat hover */
+        .hover-lift {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .hover-lift:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(99, 102, 241, 0.4);
+        }
+    </style>
+</head>
+<body class="bg-dark text-slate-300 antialiased selection:bg-primary selection:text-white">
+
+    <!-- Header / Navigasi -->
+    <header class="fixed w-full top-0 z-50 bg-dark/80 backdrop-blur-md border-b border-white/10">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Logo -->
+            <a href="#" class="text-2xl font-bold text-white tracking-tight">
+                Bastian<span class="text-primary">.</span>
+            </a>
+
+            <!-- Menu Desktop -->
+            <nav class="hidden md:flex space-x-8">
+                <a href="#beranda" class="text-sm font-medium hover:text-primary transition-colors">Beranda</a>
+                <a href="#tentang" class="text-sm font-medium hover:text-primary transition-colors">Tentang</a>
+                <a href="#karya" class="text-sm font-medium hover:text-primary transition-colors">Karya</a>
+                <a href="#layanan" class="text-sm font-medium hover:text-primary transition-colors">Layanan</a>
+                <a href="#kontak" class="px-4 py-2 text-sm font-medium text-white bg-primary rounded-full hover:bg-indigo-600 transition-colors">Hubungi Saya</a>
+            </nav>
+
+            <!-- Tombol Menu Mobile -->
+            <button id="mobile-menu-btn" class="md:hidden text-white focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                </svg>
+            </button>
+        </div>
+
+        <!-- Menu Mobile (Tersembunyi secara default) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-card border-t border-white/10">
+            <nav class="flex flex-col px-6 py-4 space-y-4">
+                <a href="#beranda" class="text-white hover:text-primary">Beranda</a>
+                <a href="#tentang" class="text-white hover:text-primary">Tentang</a>
+                <a href="#karya" class="text-white hover:text-primary">Karya</a>
+                <a href="#kontak" class="text-white hover:text-primary">Kontak</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="beranda" class="min-h-screen flex items-center pt-20">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 space-y-6">
+                    <h1 class="text-4xl md:text-6xl font-bold text-white leading-tight">
+                        Halo, Saya <br>
+                        <span class="text-gradient">Bastian Ilham Farizqi</span>
+                    </h1>
+                    <p class="text-lg text-slate-400 max-w-lg">
+                        Saya seorang Web Developer sekaligus UI Designer yang suka bikin tampilan digital modern, enak dilihat, dan nyaman dipakai.
+                    </p>
+                    <div class="flex flex-wrap gap-4 pt-2">
+                        <a href="#karya" class="px-8 py-3 bg-primary text-white font-medium rounded-lg hover:bg-indigo-600 transition-all shadow-lg shadow-indigo-500/30">
+                            Lihat Portofolio
+                        </a>
+                        <a href="#kontak" class="px-8 py-3 bg-transparent border border-slate-600 text-white font-medium rounded-lg hover:bg-slate-800 transition-all">
+                            Kontak Saya
+                        </a>
+                    </div>
+                    
+                    <!-- Social Proof / Stats Kecil -->
+                    <div class="pt-8 flex items-center gap-6 text-sm text-slate-400">
+                        <div class="flex -space-x-2">
+                            <img class="w-8 h-8 rounded-full border-2 border-dark" src="https://picsum.photos/seed/user1/100/100" alt="Client">
+                            <img class="w-8 h-8 rounded-full border-2 border-dark" src="https://picsum.photos/seed/user2/100/100" alt="Client">
+                            <img class="w-8 h-8 rounded-full border-2 border-dark" src="https://picsum.photos/seed/user3/100/100" alt="Client">
+                        </div>
+                        <p>Dipercaya oleh <span class="text-white font-bold">10+</span> klien bahagia.</p>
+                    </div>
+                </div>
+
+                <div class="order-1 md:order-2 flex justify-center relative">
+                    <!-- Lingkaran Dekoratif -->
+                    <div class="absolute w-72 h-72 bg-primary/20 rounded-full blur-3xl -z-10 animate-pulse"></div>
+                    <!-- Foto Profil -->
+                    <img src="img/b.jpeg" alt="Bastian Ilham Farizqi" class="relative w-64 h-64 md:w-80 md:h-80 object-cover rounded-2xl rotate-3 hover:rotate-0 transition-transform duration-500 shadow-2xl border border-white/10">
+                </div>
+            </div>
+        </section>
+
+        <!-- Tentang Saya -->
+        <section id="tentang" class="py-20 bg-slate-900/50">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-white mb-4">Tentang Saya</h2>
+                    <div class="w-16 h-1 bg-primary mx-auto rounded-full"></div>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-bold text-white mb-4">Mengubah Ide Menjadi Realitas Digital</h3>
+                        <p class="text-slate-400 mb-6 leading-relaxed">
+                            Nama saya <strong>Bastian Ilham Farizqi</strong>. Saya cukup fokus dan tertarik di dunia web development. Buat saya, website yang bagus bukan cuma soal kode yang rapi, tapi juga gimana website itu bisa benar-benar membantu dan memudahkan penggunanya.
+
+Saya terbiasa menggunakan HTML, CSS, JavaScript, dan Tailwind CSS untuk membangun tampilan web yang modern, responsif, dan enak dipakai. Siap bantu bikin kehadiran online yang terlihat solid dan profesional.
+                        </p>
+                        <p class="text-slate-400 mb-8 leading-relaxed">
+                            Dengan pengalaman dalam HTML, CSS, JavaScript, dan Tailwind CSS, saya siap membantu Anda membangun kehadiran online yang kuat dan profesional.
+                        </p>
+                        
+                        <!-- Skill Tags (UPDATED PERCENTAGES ONLY) -->
+                        <div class="space-y-4">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-white">HTML & CSS</span>
+                                    <span class="text-sm font-medium text-white">55%</span>
+                                </div>
+                                <div class="w-full bg-slate-700 rounded-full h-2.5">
+                                    <div class="bg-primary h-2.5 rounded-full" style="width: 55%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-white">JavaScript & Tailwind</span>
+                                    <span class="text-sm font-medium text-white">40%</span>
+                                </div>
+                                <div class="w-full bg-slate-700 rounded-full h-2.5">
+                                    <div class="bg-secondary h-2.5 rounded-full" style="width: 40%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <span class="text-sm font-medium text-white">UI/UX Design</span>
+                                    <span class="text-sm font-medium text-white">35%</span>
+                                </div>
+                                <div class="w-full bg-slate-700 rounded-full h-2.5">
+                                    <div class="bg-pink-500 h-2.5 rounded-full" style="width: 35%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools Icons Grid (HANYA 3 ITEM) -->
+                    <div class="grid grid-cols-3 gap-4">
+                        <!-- 1. Web Dev -->
+                        <div class="bg-card p-6 rounded-xl text-center hover-lift cursor-default">
+                            <svg class="w-8 h-8 mx-auto text-orange-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <span class="text-sm font-medium">Web Dev</span>
+                        </div>
+                        
+                        <!-- 2. Cepat -->
+                        <div class="bg-card p-6 rounded-xl text-center hover-lift cursor-default">
+                            <svg class="w-8 h-8 mx-auto text-yellow-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                            <span class="text-sm font-medium">Cepat</span>
+                        </div>
+                        
+                        <!-- 3. Clean Code -->
+                        <div class="bg-card p-6 rounded-xl text-center hover-lift cursor-default">
+                            <svg class="w-8 h-8 mx-auto text-purple-500 mb-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"></path></svg>
+                            <span class="text-sm font-medium">Clean Code</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Layanan -->
+        <section id="layanan" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl font-bold text-white mb-4">Layanan Saya</h2>
+                    <p class="text-slate-400">Solusi profesional untuk kebutuhan digital bisnis Anda.</p>
+                </div>
+
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-card p-8 rounded-2xl border border-white/5 hover-lift">
+                        <div class="w-12 h-12 bg-indigo-500/20 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Web Development</h3>
+                        <p class="text-slate-400">Membangun website yang cepat, aman, dan dapat diandalkan menggunakan teknologi terbaru.</p>
+                    </div>
+
+                    <div class="bg-card p-8 rounded-2xl border border-white/5 hover-lift">
+                        <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">UI/UX Design</h3>
+                        <p class="text-slate-400">Merancang antarmuka yang intuitif dan menarik secara visual untuk pengalaman pengguna terbaik.</p>
+                    </div>
+
+                    <div class="bg-card p-8 rounded-2xl border border-white/5 hover-lift">
+                        <div class="w-12 h-12 bg-pink-500/20 rounded-lg flex items-center justify-center mb-6">
+                            <svg class="w-6 h-6 text-pink-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 18h.01M8 21h8a2 2 0 002-2V5a2 2 0 00-2-2H8a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-3">Mobile Friendly</h3>
+                        <p class="text-slate-400">Memastikan website Anda terlihat sempurna di semua perangkat, dari desktop hingga smartphone.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portofolio / Karya -->
+        <section id="karya" class="py-20 bg-slate-900/50">
+            <div class="container mx-auto px-6">
+                <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                    <div>
+                        <h2 class="text-3xl font-bold text-white mb-2">Karya Terbaru</h2>
+                        <p class="text-slate-400">Beberapa proyek pilihan yang telah saya kerjakan.</p>
+                    </div>
+                </div>
+
+                <!-- Grid diubah menjadi md:grid-cols-2 agar seimbang untuk 2 item -->
+                <div class="grid md:grid-cols-2 gap-8">
+                    
+                    <!-- Project 1 -->
+                    <article class="bg-card rounded-xl overflow-hidden hover-lift group border border-white/5">
+                        <div class="relative overflow-hidden h-48">
+                            <div class="absolute inset-0 bg-black/50 group-hover:bg-transparent transition-colors z-10"></div>
+                            <img src="B.jpeg" alt="Proyek E-Commerce" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-secondary uppercase tracking-wider">Login_page</span>
+                            <h3 class="text-xl font-bold text-white mt-2 mb-3"></h3>
+                            <p class="text-slate-400 text-sm mb-4">Membuat tampilan halaman login .</p>
+                            <div class="flex gap-2">
+                                <span class="px-2 py-1 bg-slate-700 text-xs text-slate-300 rounded">HTML</span>
+                                <span class="px-2 py-1 bg-slate-700 text-xs text-slate-300 rounded">CSS</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2 -->
+                    <article class="bg-card rounded-xl overflow-hidden hover-lift group border border-white/5">
+                        <div class="relative overflow-hidden h-48">
+                            <div class="absolute inset-0 bg-black/50 group-hover:bg-transparent transition-colors z-10"></div>
+                            <img src="B2.jpeg" alt="Proyek Landing Page" class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500">
+                        </div>
+                        <div class="p-6">
+                            <span class="text-xs font-bold text-primary uppercase tracking-wider">MEMBUAT CRUD</span>
+                            <h3 class="text-xl font-bold text-white mt-2 mb-3"></h3>
+                            <p class="text-slate-400 text-sm mb-4">Web Untuk Mencari Data Alumni.</p>
+                            <div class="flex gap-2">
+                                <span class="px-2 py-1 bg-slate-700 text-xs text-slate-300 rounded">HTML5</span>
+                                <span class="px-2 py-1 bg-slate-700 text-xs text-slate-300 rounded">CSS3</span>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Kontak -->
+        <section id="kontak" class="py-20">
+            <div class="container mx-auto px-6">
+                <div class="bg-gradient-to-br from-indigo-900 to-purple-900 rounded-3xl p-8 md:p-16 shadow-2xl relative overflow-hidden">
+                    <!-- Background Decoration -->
+                    <div class="absolute top-0 right-0 -mr-20 -mt-20 w-80 h-80 bg-white/10 rounded-full blur-3xl"></div>
+                    <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-60 h-60 bg-secondary/20 rounded-full blur-3xl"></div>
+
+                    <div class="relative grid md:grid-cols-2 gap-12 items-center">
+                        <div>
+                            <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Mari Bekerja Sama!</h2>
+                            <p class="text-indigo-100 text-lg mb-8">Punya proyek menarik atau ingin berdiskusi? Jangan ragu untuk menghubungi saya.</p>
+                            
+                            <div class="space-y-4">
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                                    </div>
+                                    <span class="text-white font-medium">bastian@example.com</span>
+                                </div>
+                                <div class="flex items-center space-x-4">
+                                    <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-white">
+                                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"></path></svg>
+                                    </div>
+                                    <span class="text-white font-medium">Indonesia</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Contact Form -->
+                        <form class="space-y-4 bg-white/10 p-6 rounded-xl backdrop-blur-sm border border-white/10" onsubmit="event.preventDefault();">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-indigo-100 mb-1">Nama Lengkap</label>
+                                <input type="text" id="name" class="w-full px-4 py-2 rounded-lg bg-dark/50 border border-white/10 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Nama Anda">
+                            </div>
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-indigo-100 mb-1">Email</label>
+                                <input type="email" id="email" class="w-full px-4 py-2 rounded-lg bg-dark/50 border border-white/10 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="email@anda.com">
+                            </div>
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-indigo-100 mb-1">Pesan</label>
+                                <textarea id="message" rows="3" class="w-full px-4 py-2 rounded-lg bg-dark/50 border border-white/10 text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-primary" placeholder="Tulis pesan Anda..."></textarea>
+                            </div>
+                            <button type="submit" class="w-full py-3 bg-white text-primary font-bold rounded-lg hover:bg-slate-200 transition-colors shadow-lg">
+                                Kirim Pesan
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-dark border-t border-white/10 pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-12">
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="text-2xl font-bold text-white tracking-tight">
+                        Bastian<span class="text-primary">.</span>
+                    </a>
+                    <p class="text-slate-400 mt-4 max-w-sm">
+                        Portofolio Bastian Ilham Farizqi. Membantu bisnis tumbuh melalui desain web yang inovatif dan pengembangan teknologi.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Tautan</h4>
+                    <ul class="space-y-2 text-slate-400">
+                        <li><a href="#beranda" class="hover:text-primary transition-colors">Beranda</a></li>
+                        <li><a href="#tentang" class="hover:text-primary transition-colors">Tentang</a></li>
+                        <li><a href="#karya" class="hover:text-primary transition-colors">Karya</a></li>
+                        <li><a href="#kontak" class="hover:text-primary transition-colors">Kontak</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4">Sosial Media</h4>
+                    <div class="flex space-x-4">
+                        <!-- 1. WhatsApp -->
+                        <a href="https://wa.me/6281234567890" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-green-600 hover:text-white transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.867-2.03-.967-.272-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.519.149-.174.198-.298.298-.497.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.718 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+                        </a>
+                        
+                        <!-- 2. GitHub -->
+                        <a href="https://github.com/" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-white hover:text-black transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+
+                        <!-- 3. Instagram -->
+                        <a href="https://www.instagram.com/bastianilhm00?igsh=MWdjbHJ4MmgzMXgyaQ%3D%3D&utm_source=qr" target="_blank" class="w-10 h-10 rounded-full bg-slate-800 flex items-center justify-center text-slate-400 hover:bg-pink-600 hover:text-white transition-all">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-white/10 pt-8 text-center text-slate-500 text-sm">
+                &copy; 2023 Bastian Ilham Farizqi. Dibuat dengan Tailwind CSS.
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Minimal untuk Menu Mobile -->
+    <script>
+        const btn = document.getElementById('mobile-menu-btn');
+        const menu = document.getElementById('mobile-menu');
+
+        btn.addEventListener('click', () => {
+            menu.classList.toggle('hidden');
+        });
+
+        const mobileLinks = menu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                menu.classList.add('hidden');
+            });
+        });
+    </script>
+</body>
+</html>
